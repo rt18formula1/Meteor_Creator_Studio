@@ -60,7 +60,7 @@ export default function HubPage() {
             <h2 className="mb-4 text-xs font-semibold uppercase tracking-wider text-lumina-text-muted">
               クイックスタート
             </h2>
-            <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
               <QuickAction
                 href="/apps/photo"
                 title="新規ドキュメント"
@@ -70,6 +70,11 @@ export default function HubPage() {
                 href="/apps/photo"
                 title="画像を開く"
                 description="PNG / JPEG / WebP"
+              />
+              <QuickAction
+                href="/studio"
+                title="Agent-first Studio"
+                description="ログインなしで即編集。人間とAI Agentが同じドキュメントを編集"
               />
               <QuickAction
                 href="/developers"
