@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test:agent-first": "node src/lib/agent-first/core.test.mts"
   },
   "dependencies": {
     "fabric": "^7.4.0",
